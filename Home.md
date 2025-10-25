@@ -9,4 +9,5 @@ HANAMI_PORT=2300
 HANAMI_ENV=development
 DATABASE_URL=postgres://localhost/bookshelf_dev
 ```
-
++ When trying to run rspec or db create received error `Hanami::ComponentLoadError: A database_url for gateway default is required to start :db.`
++ Moved DATABASE_URL back in .ENV and it was happy again. Changed port setting in `.env.local` and it seemed to read that.
